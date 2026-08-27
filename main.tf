@@ -22,6 +22,6 @@ resource "aws_instance" "mumbaiserver" {
   
 
   tags = {
-    Name = "Web-server-test2"
+    Name = "Web-server-test3"
   }
 }
